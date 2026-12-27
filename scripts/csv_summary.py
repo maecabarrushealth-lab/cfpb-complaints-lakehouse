@@ -30,10 +30,19 @@ def __main__():
     # csv_files = list(folder_path.glob("*.csv"))
     print(f"Folder path: {folder_path}")
 
+    if not folder_path.is_dir():
+
+        echo $?
+        sys.exit(f"Error {sys.argv[1]} does not existed")
+        
+    total_rows = 0 
     for csv_file_path in Path.glob(folder_path,"*.csv"):
         # print(f"File path: {csv_file_path}")
         row_count = summarize_csv(csv_file_path.as_posix()) # I also not farmilar with as_posix function 
         print(f"File name: {csv_file_path}, Row count: {row_count}")
+        total_rows += row_count
+
+    print(f"Total rows: {total_rows}")
 
 if __name__ == "__main__":
     __main__()
