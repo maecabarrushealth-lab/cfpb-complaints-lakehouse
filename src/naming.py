@@ -1,3 +1,6 @@
+import re
+
+
 def snake(name: str) -> str: 
-    return name.lower().replace(" ", "_").replace('-','_')
+    return re.sub("[^a-z0-9]+","_",name.lower()).strip("_")
 
