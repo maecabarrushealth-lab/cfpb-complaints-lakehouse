@@ -31,8 +31,6 @@ def __main__():
     print(f"Folder path: {folder_path}")
 
     if not folder_path.is_dir():
-
-        echo $?
         sys.exit(f"Error {sys.argv[1]} does not existed")
         
     total_rows = 0 
