@@ -1,0 +1,7 @@
+CREATE CATALOG IF NOT EXISTS cfpb_dev;
+CREATE SCHEMA IF NOT EXISTS cfpb_dev.landing;
+CREATE SCHEMA IF NOT EXISTS cfpb_dev.bronze;
+CREATE SCHEMA IF NOT EXISTS cfpb_dev.silver;
+CREATE SCHEMA IF NOT EXISTS cfpb_dev.gold;
+CREATE SCHEMA IF NOT EXISTS cfpb_dev.ops;
+CREATE VOLUME IF NOT EXISTS cfpb_dev.landing.raw;
